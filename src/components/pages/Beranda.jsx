@@ -24,33 +24,34 @@ export const Beranda = () => {
             TONTI MU'ALLIMIN // PANGANEN PERPUNKMU!
           </span>
         </div>
-        <h1 className="text-4xl md:text-6xl font-black tracking-tight text-white uppercase max-w-4xl leading-tight">
+        <h1 className="text-4xl md:text-6xl font-black tracking-[0.002em] md:tracking-[-0.007em] text-white uppercase max-w-4xl leading-tight">
           OJO LALI <span className="text-theme-focus underline decoration-4 decoration-black">MANGAN PERPUNK</span> REK!
         </h1>
         <p className="mt-4 max-w-2xl mx-auto text-base md:text-lg text-zinc-300 font-medium">
           Kudu siap sakdurunge mudhun lapangan, rek! Racik urutan aba-aba, pangan aturan Perpang nganti khatam, ben ora grogi lan presisi pol!
         </p>
 
-        <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-4xl mx-auto text-left">
+        <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 max-w-4xl w-full mx-auto text-left">
           <button
             onClick={() => setCurrentPage('editor')}
-            className="glass-card p-5 text-left theme-editor-cta relative group hover:-translate-y-1 transition-transform border-2 border-black shadow-[4px_4px_0px_#000]"
+            className="glass-card p-5 sm:p-7 text-left theme-editor-cta relative group min-h-[120px] lg:min-h-[210px] sm:col-span-2 lg:col-span-1 lg:row-span-2 flex items-center hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-amber-400 transition-transform border-2 border-black shadow-[4px_4px_0px_#000]"
           >
-            <div className="flex items-center gap-3.5">
-              <div className="w-12 h-12 bg-amber-400 text-black border-2 border-black shadow-[2px_2px_0px_#000] flex items-center justify-center font-black shrink-0">
-                <Edit3 className="h-6 w-6" />
+            <div className="flex items-center gap-4 w-full">
+              <div className="w-14 h-14 sm:w-16 sm:h-16 bg-amber-400 text-black border-2 border-black shadow-[2px_2px_0px_#000] flex items-center justify-center font-black shrink-0">
+                <Edit3 className="h-7 w-7" aria-hidden="true" />
               </div>
-              <div>
-                <span className="text-[10px] font-mono font-bold uppercase text-amber-400 tracking-wider">WORKSPACE</span>
-                <h3 className="text-lg font-black text-white uppercase leading-tight">Racik Aba-aba</h3>
-                <p className="text-xs text-zinc-300 mt-0.5">Tata pos, materi & formasi lapangan.</p>
+              <div className="flex-1">
+                <span className="text-xs font-mono font-bold uppercase text-amber-400 tracking-wider">WORKSPACE</span>
+                <h3 className="text-2xl sm:text-3xl font-black text-white uppercase leading-tight">Racik Aba-aba</h3>
+                <p className="text-sm text-zinc-300 mt-1">Tata pos, materi & formasi lapangan.</p>
               </div>
+              <ArrowRight className="h-5 w-5 text-amber-400 shrink-0" aria-hidden="true" />
             </div>
           </button>
 
           <button
             onClick={() => setCurrentPage('viewer')}
-            className="glass-card p-5 text-left relative group hover:-translate-y-1 transition-transform border-2 border-black shadow-[4px_4px_0px_#000]"
+            className="glass-card p-4 sm:p-5 text-left relative group min-h-[92px] focus-visible:ring-2 focus-visible:ring-cyan-400 hover:-translate-y-1 transition-transform border-2 border-black shadow-[4px_4px_0px_#000]"
           >
             <div className="flex items-center gap-3.5">
               <div className="w-12 h-12 bg-cyan-400 text-black border-2 border-black shadow-[2px_2px_0px_#000] flex items-center justify-center font-black shrink-0">
@@ -66,7 +67,7 @@ export const Beranda = () => {
 
           <button
             onClick={() => setCurrentPage('visualisasi')}
-            className="glass-card p-5 text-left theme-visualisasi-cta relative group hover:-translate-y-1 transition-transform border-2 border-black shadow-[4px_4px_0px_#000]"
+            className="glass-card p-4 sm:p-5 text-left theme-visualisasi-cta relative group min-h-[92px] focus-visible:ring-2 focus-visible:ring-emerald-400 hover:-translate-y-1 transition-transform border-2 border-black shadow-[4px_4px_0px_#000]"
           >
             <div className="flex items-center gap-3.5">
               <div className="w-12 h-12 bg-emerald-400 text-black border-2 border-black shadow-[2px_2px_0px_#000] flex items-center justify-center font-black shrink-0">
