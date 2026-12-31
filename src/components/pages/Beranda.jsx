@@ -6,7 +6,7 @@ export const Beranda = () => {
   const { setCurrentPage, history, loadPlan } = usePlan();
 
   return (
-    <div className="page-content anim-fade-in space-y-12">
+    <div className="page-content home-page anim-fade-in space-y-12">
       <section className="text-center py-8 md:py-12 flex flex-col items-center">
         <div className="relative mb-5 group cursor-default">
           <img
@@ -31,7 +31,7 @@ export const Beranda = () => {
           Kudu siap sakdurunge mudhun lapangan, rek! Racik urutan aba-aba, pangan aturan Perpang nganti khatam, ben ora grogi lan presisi pol!
         </p>
 
-        <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 max-w-4xl w-full mx-auto text-left">
+        <div className="home-card-stagger mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 max-w-4xl w-full mx-auto text-left">
           <button
             onClick={() => setCurrentPage('editor')}
             className="glass-card perpang-soft-surface p-5 sm:p-7 text-left theme-editor-cta relative group min-h-[120px] lg:min-h-[210px] sm:col-span-2 lg:col-span-1 lg:row-span-2 flex items-center hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-amber-400 transition-transform border-2 border-black shadow-[4px_4px_0px_#000]"
