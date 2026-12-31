@@ -1,8 +1,8 @@
 import React from 'react';
 
 export const PrivacyNotice = () => (
-  <details className="text-left text-xs leading-relaxed text-zinc-300">
-    <summary className="cursor-pointer underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">
+  <details className="rounded border border-black bg-[#1D1D1F] p-2 text-left text-xs leading-relaxed text-[#C7C7CC]">
+    <summary className="cursor-pointer font-semibold text-[#F5F5F7] underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">
       Privasi & penggunaan
     </summary>
     <div className="mt-2 max-w-md space-y-2">

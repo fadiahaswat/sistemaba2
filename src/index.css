@@ -64,6 +64,10 @@ body {
   box-shadow: 4px 4px 0px #000000;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
+/* Near-black surfaces soften contrast without weakening the signature black outline. */
+.glass-card.perpang-soft-surface {
+  background-color: #1d1d1f;
+}
 .glass-card:hover {
   border-color: #000000;
   box-shadow: 6px 6px 0px #000000;
