@@ -1,5 +1,3 @@
-﻿import html2canvas from 'html2canvas';
-import { jsPDF } from 'jspdf';
 import { ALL_COMMANDS_FLAT } from '../context/PlanContext';
 
 export const formatPlanAsText = (plan) => {
@@ -40,6 +38,10 @@ export const formatPlanAsText = (plan) => {
 };
 
 export const exportPlanToPDF = async (plan) => {
+  const [{ default: html2canvas }, { jsPDF }] = await Promise.all([
+    import('html2canvas'),
+    import('jspdf')
+  ]);
   const container = document.createElement('div');
   container.style.position = 'fixed';
   container.style.left = '-9999px';
