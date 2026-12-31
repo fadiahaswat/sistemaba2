@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { X, ExternalLink, FileText, Download } from 'lucide-react';
 
 export const PdfViewerModal = ({ isOpen, onClose, pdfUrl, txtUrl, pdfTitle }) => {
@@ -80,7 +80,7 @@ export const PdfViewerModal = ({ isOpen, onClose, pdfUrl, txtUrl, pdfTitle }) =>
               <ExternalLink className="w-3.5 h-3.5" /> Tab Baru
             </a>
 
-            <button onClick={onClose} className="p-1 border border-black bg-zinc-800 hover:bg-red-500 hover:text-black text-zinc-300">
+            <button onClick={onClose} aria-label="Tutup dokumen" className="p-1 border border-black bg-zinc-800 hover:bg-red-500 hover:text-black text-zinc-300">
               <X className="w-5 h-5" />
             </button>
           </div>

@@ -7,6 +7,19 @@ export const HelperBox = () => {
   const { plan, savePlanToHistory, newPlan, duplicatePlan, showToast } = usePlan();
   const [manualCopyText, setManualCopyText] = useState(null);
 
+  const [exportingPDF, setExportingPDF] = useState(false);
+
+  const handleExportPDF = async () => {
+    setExportingPDF(true);
+    try {
+      await exportPlanToPDF(plan);
+    } catch {
+      showToast('Gagal ekspor PDF. Coba maneh, rek!');
+    } finally {
+      setExportingPDF(false);
+    }
+  };
+
   const handleCopyText = async () => {
     const text = formatPlanAsText(plan);
     try {
@@ -89,12 +102,14 @@ export const HelperBox = () => {
               <span>Salin</span>
             </button>
             <button
-              onClick={() => exportPlanToPDF(plan)}
+              onClick={handleExportPDF}
+              disabled={exportingPDF}
+              aria-busy={exportingPDF}
               className="btn bg-zinc-800 hover:bg-zinc-700 text-white text-xs flex-1 flex flex-col items-center justify-center gap-1 p-2 h-16 min-w-[70px]"
               title="Ekspor PDF"
             >
               <Download className="h-5 w-5" />
-              <span>PDF</span>
+              <span>{exportingPDF ? 'Memuat...' : 'PDF'}</span>
             </button>
             <button
               onClick={() => exportPlanToDocx(plan)}

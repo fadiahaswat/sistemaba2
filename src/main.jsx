@@ -5,7 +5,7 @@ import './index.css';
 import { registerSW } from 'virtual:pwa-register';
 
 // Registrasi service worker auto-update
-registerSW({ immediate: true });
+registerSW({ immediate: false });
 
 
 ReactDOM.createRoot(document.getElementById('root')).render(

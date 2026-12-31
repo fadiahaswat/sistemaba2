@@ -39,12 +39,14 @@ export const EditorPage = () => {
             </div>
             <input
               type="text"
+              aria-label="Nama aba-aba"
               value={plan.title}
               onChange={(e) => updatePlanField('title', e.target.value)}
               placeholder="JENENG ABA-ABA (KUDU DIISI REK)"
               className="form-input w-full p-2 text-sm text-white font-mono uppercase"
             />
             <textarea
+              aria-label="Catatan skenario"
               value={plan.description}
               onChange={(e) => updatePlanField('description', e.target.value)}
               placeholder="Cathetan singkat racikan skenario..."
@@ -53,12 +55,14 @@ export const EditorPage = () => {
             />
             <input
               type="date"
+              aria-label="Tanggal latihan atau lomba"
               value={plan.date || ''}
               onChange={(e) => updatePlanField('date', e.target.value)}
               className="form-input w-full p-2 border rounded-lg text-zinc-300 text-sm"
             />
             <input
               type="text"
+              aria-label="Lokasi latihan atau lomba"
               value={plan.location}
               onChange={(e) => updatePlanField('location', e.target.value)}
               placeholder="Lokasi Latihan / Lomba"

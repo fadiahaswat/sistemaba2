@@ -12,6 +12,10 @@ export const Beranda = () => {
           <img
             src="./manganperpunknew.svg"
             alt="Mangan Perpunk Mascot"
+            width="256"
+            height="256"
+            decoding="async"
+            fetchPriority="high"
             className="w-48 h-48 sm:w-56 sm:h-56 md:w-64 md:h-64 mx-auto object-contain drop-shadow-[0_12px_24px_rgba(0,0,0,0.9)] group-hover:scale-105 transition-transform duration-300"
           />
         </div>
